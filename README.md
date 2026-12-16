@@ -43,7 +43,7 @@ All series come from FRED (Federal Reserve Economic Data), covering 1990 to 2026
 |Federal Funds Rate|FEDFUNDS|Monthly|
 |Consumer Price Index|CPIAUCSL|Monthly|
 |Unemployment Rate|UNRATE|Monthly|
-|Real GDP|GDPC!|Quarterly|
+|Real GDP|GDPC1|Quarterly|
 
 
 
@@ -70,7 +70,7 @@ The Power BI report has two pages. The first shows the Fed rate, inflation and u
 
 
 
-!\[Timeline of the Fed rate, inflation and unemployment](powerbi/screenshots/timeline.png)
+![Timeline of the Fed rate, inflation and unemployment](powerbi/screenshots/timeline.png)
 
 
 
@@ -78,7 +78,7 @@ The second shows how strongly rate changes correlate with later inflation and un
 
 
 
-!\[lag correlations](powerbi/screenshots/lag\_analysis.png)
+![lag correlations](powerbi/screenshots/lag\_analysis.png)
 
 
 
